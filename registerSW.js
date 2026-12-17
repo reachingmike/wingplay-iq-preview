@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/wingplay-iq-preview/sw.js', { scope: '/wingplay-iq-preview/' })})}
